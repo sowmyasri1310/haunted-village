@@ -1,6 +1,6 @@
 class Player:
     def __init__(self):
-        self.health = 50
+        self.health = 100
         self.score = 0
         self.inventory = []
         self.level = 1
